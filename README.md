@@ -4,7 +4,7 @@ TPDE 2026/2027 - Grupo 12
 
 Alvo: Câmara Municipal de Sines (`sines.pt`)
 
-## Componentes
+## Componente
 
 - Teste de penetração: reconhecimento passivo, metodologia PTES (20%)
 - Tutorial de ataque web: trabalho individual (20%)
